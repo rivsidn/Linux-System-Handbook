@@ -152,6 +152,8 @@ export SSH_ASKPASS="$HOME/.local/bin/device-askpass"
 export SSH_ASKPASS_REQUIRE=force
 ```
 
+只能在自己这个终端设置。
+
 登录已有凭据的设备或执行命令。
 
 ```bash
@@ -175,6 +177,19 @@ unset SSH_ASKPASS SSH_ASKPASS_REQUIRE
 
 
 ## 附录
+
+### secret-tool 使用说明
+
+```
+# 存储
+secret-tool store --label='Label' {attribute} {value} ...
+# 查找
+secret-tool lookup {attribute} {value} ...
+# 清空
+secret-tool clear {attribute} {value} ...
+# 搜索
+secret-tool search [--all]{attribute} {value} ...
+```
 
 ### 参考资料
 
